@@ -1,0 +1,25 @@
+meta {
+  name: GET ALL
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:8080/api/personas
+  body: json
+  auth: inherit
+}
+
+body:json {
+   {
+      "id": 1,
+      "nombreCompleto": "Juan Pérez",
+      "tipo": "docente",
+      "gradoCurso": "Simulacion"
+    }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

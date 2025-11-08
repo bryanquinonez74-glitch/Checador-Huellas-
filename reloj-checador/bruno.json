@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "reloj-checador",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
